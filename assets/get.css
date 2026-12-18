@@ -1,0 +1,6 @@
+/* /get page: link buttons in the site's gold button style */
+.get-btn { display: block; margin: 14px 0 0; padding: 15px 22px; border-radius: 12px; text-decoration: none;
+  font: 800 17px/1.2 "Be Vietnam Pro", sans-serif; color: var(--night); background: var(--gold); text-align: center; }
+.get-btn:active { transform: translateY(2px); }
+#get-soon p, #get-stores p { margin: 0; }
+#get-going { color: var(--gold); font-weight: 700; margin-bottom: 10px !important; }
