@@ -209,6 +209,13 @@ section.band > .wrap { padding-block: 72px; }
    the panel's width (21em wide), so the plate, bowl, dice and discs keep their proportions at every size. */
 .art { container-type: inline-size; }
 .art .scene.bowlscene { height: 12.6em; font-size: 17px; font-size: calc(100cqw / 21); }
+/* 19 Dec: the large card, tile and landlord pictures fill more of their windows; the card fan also sits in the middle.
+   The tiles follow the window's width (cqw, as the bowls do) so they never reach its edges on a small phone. */
+.art .fan { font-size: 2.2em; width: 6.6em; }
+.art .fan .pc { left: calc(50% - 1.25em); bottom: 1.33em; }
+.art .scene.ddzscene { font-size: 26.4px; }
+.art .mjtable { font-size: 12px; font-size: min(19.5px, 4.24cqw); }
+@media (max-width: 860px) { .art .scene.ddzscene { font-size: 20.4px; } }
 .bowlscene .plate { width: 15.4em; height: 6.6em; bottom: 1.5em; }
 .bowlscene .dome { top: .9em; left: calc(50% + 3.2em); }
 .bowlscene .dome.gx8 { left: calc(50% - 9em); }
@@ -227,7 +234,7 @@ section.band > .wrap { padding-block: 72px; }
 .more-grid .pc .ix { top: 2px; left: 4px; }
 .more-grid .pc .pip { right: 3px; bottom: 1px; }
 .more-grid .fan { width: 150px; height: 90px; }
-.more-grid .fan .pc { left: 55px; bottom: 6px; }
+.more-grid .fan .pc { --cw: 56px; left: 47px; bottom: 12px; }   /* 19 Dec: larger and centred, as in the app lobby */
 .more-grid .fan.hanafuda .hw-card { position: absolute; left: 50%; bottom: 8px; width: 48px; height: 76px; margin-left: -24px; box-sizing: border-box; border-radius: 6px; display: grid; place-items: center; background: #c41e24; color: #fff6df; border: 2px solid #fff6df; font-family: var(--display); font-weight: 800; font-size: 24px; transform-origin: 50% 120%; transform: rotate(var(--a)); box-shadow: 0 3px 6px rgba(0,0,0,.4); }
 .more-grid .fan.flower .hw-card { width: 50px; height: 70px; margin-left: -25px; bottom: 14px; padding: 0; overflow: hidden; background: #fffaf0; border: 1px solid #d9c49a; transform-origin: 50% 100%; transform: translateX(var(--x, 0)) rotate(var(--a)); }
 .more-grid .fan.flower .hw-card svg { display: block; width: 100%; height: 100%; }
@@ -243,7 +250,7 @@ section.band > .wrap { padding-block: 72px; }
 .more-grid .pieces { display: flex; gap: 6px; align-items: center; }
 .more-grid .piece { box-sizing: content-box; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, #fff8e6, #e8d3a6); border: 3px solid #8c5a2a; font-family: var(--display); font-weight: 800; font-size: 21px; box-shadow: 0 3px 6px rgba(0,0,0,.4); }
 .more-grid .piece.red { color: #c41e24; } .more-grid .piece.blk { color: #2b170b; }
-.more-grid .pieces.oct .piece { border-radius: 0; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); border: 0; background: #f0dcae; }
+.more-grid .pieces.oct .piece { border-radius: 0; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); border: 0; background: #f0dcae; width: 47px; height: 47px; font-size: 23.5px; }
 .more-grid .pieces.oct .piece.blk { color: #1f6b4a; }
 @media (max-width: 520px) {
   .more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
