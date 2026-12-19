@@ -11,7 +11,7 @@
   var TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad';
 
   // Places offered on the form. The server makes the final decision.
-  var US = [['AK','Alaska'],['AZ','Arizona'],['CA','California'],['CO','Colorado'],['DE','Delaware'],['HI','Hawaii'],
+  var US = [['AK','Alaska'],['AZ','Arizona'],['CO','Colorado'],['DE','Delaware'],['HI','Hawaii'],
     ['ID','Idaho'],['IA','Iowa'],['KS','Kansas'],['LA','Louisiana'],['NE','Nebraska',19],['NV','Nevada'],
     ['NC','North Carolina'],['ND','North Dakota'],['PA','Pennsylvania'],['RI','Rhode Island'],['TX','Texas'],['WI','Wisconsin']];
   var CA = [['AB','Alberta'],['BC','British Columbia',19],['MB','Manitoba'],['NB','New Brunswick',19],
