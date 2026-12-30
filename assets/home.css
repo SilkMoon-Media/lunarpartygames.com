@@ -59,6 +59,11 @@ nav.main a:hover { color: var(--gold-soft); }
 .hero-intro .mark { box-shadow: 0 10px 30px rgba(0,0,0,.35); }
 .hero .lede { color: var(--paper); }
 .host-line { text-align: center; margin: -12px 0 18px; color: var(--gold-soft); font-weight: 700; font-size: 16px; letter-spacing: .02em; }
+.hero-get { text-align: center; margin: 0 0 14px; }
+.hero-get .btn { font-size: 18px; padding: 17px 28px; }
+.hero .hero-house { margin: 0 0 18px; }
+.list-note { margin: 0 0 16px; }
+.list-note b { color: var(--gold); }
 .hero-watch { text-align: center; margin: 0 0 6px; }
 .hero-watch .btn { background: transparent; color: var(--gold-soft); border: 1px solid var(--gold-rim); box-shadow: none; font-size: 15px; padding: 12px 18px; }
 .hero-watch .btn:hover { background: rgba(230,181,74,.14); }
@@ -68,7 +73,7 @@ nav.main a:hover { color: var(--gold-soft); }
   .hero .wrap { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; align-items: center; padding-block: 64px 80px; }
   .hero-intro { margin: 0; max-width: 560px; }
   .hero-intro .mark { margin: 0 0 22px; }
-  .hero-intro .presents, .hero-intro h1.wordmark, .hero-intro .lede, .host-line, .hero-watch { text-align: left; }
+  .hero-intro .presents, .hero-intro h1.wordmark, .hero-intro .lede, .host-line, .hero-get, .hero-watch, .hero .hero-house { text-align: left; }
   .hero h1.wordmark { font-size: clamp(40px, 4.3vw, 54px); }
   .hero-form { margin: 0; max-width: 460px; justify-self: end; }
 }

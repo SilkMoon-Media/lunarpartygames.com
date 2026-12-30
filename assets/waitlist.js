@@ -21,7 +21,7 @@
 
   var MESSAGES = {
     check_email: 'Almost there! Check your inbox for an email from Lunar Party Games and tap the link inside. Don’t see it after a few minutes? Look in your Junk, Spam or Promotions folder. Still nothing, or signed up before? Write to support@silkmoonmedia.com.',
-    blocked: 'Sorry, Lunar Party Games won’t be available where you are at launch, so we can’t add you to the list.',
+    blocked: 'Sorry, the email list isn’t open where you are, so we can’t add you.',
     invalid: 'Please check your email address, pick your country (and state or province), and select the age box.',
     captcha: 'The security check didn’t go through. Please try again.',
     rate: 'Too many sign-ups from your network just now. Please try again in an hour.',
