@@ -12,12 +12,12 @@
 
   // Places offered on the form. The server makes the final decision.
   var US = [['AK','Alaska'],['AZ','Arizona'],['CO','Colorado'],['DE','Delaware'],['HI','Hawaii'],
-    ['ID','Idaho'],['IA','Iowa'],['KS','Kansas'],['LA','Louisiana'],['NE','Nebraska',19],['NV','Nevada'],
+    ['ID','Idaho'],['IA','Iowa'],['KS','Kansas'],['LA','Louisiana'],['NV','Nevada'],
     ['NC','North Carolina'],['ND','North Dakota'],['PA','Pennsylvania'],['RI','Rhode Island'],['TX','Texas'],['WI','Wisconsin']];
   var CA = [['AB','Alberta'],['BC','British Columbia',19],['MB','Manitoba'],['NB','New Brunswick',19],
     ['NL','Newfoundland and Labrador',19],['NT','Northwest Territories',19],['NS','Nova Scotia',19],['NU','Nunavut',19],
     ['ON','Ontario'],['PE','Prince Edward Island'],['SK','Saskatchewan'],['YT','Yukon',19]];
-  var COUNTRIES = [['US','United States'],['CA','Canada'],['GB','United Kingdom'],['IE','Ireland'],['CH','Switzerland']];
+  var COUNTRIES = [['US','United States'],['CA','Canada'],['IE','Ireland'],['CH','Switzerland']];
 
   var MESSAGES = {
     check_email: 'Almost there! Check your inbox for an email from Lunar Party Games and tap the link inside. Don’t see it after a few minutes? Look in your Junk, Spam or Promotions folder. Still nothing, or signed up before? Write to support@silkmoonmedia.com.',
